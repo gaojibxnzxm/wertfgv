@@ -1,0 +1,25 @@
+# 敏感配置 - 不要提交
+config.json
+config.local.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Edge 持久化目录
+C:/edge_debug/
